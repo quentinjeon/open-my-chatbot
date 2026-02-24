@@ -40,3 +40,17 @@ globs: **/*
 - 안전한 이관: 판단 불가 시 상담사에게 컨텍스트 포함 이관
 - 모듈화: Provider/Memory/Tone은 독립 교체 가능
 - 학습: 대화가 쌓일수록 응답 품질 향상
+
+## 코드-문서 동기화 규칙 (필수)
+- 레이어 추가/변경 → `docs/layer-spec.md` + `docs/module-registry.md` 업데이트
+- State 필드 추가 → `docs/layer-spec.md`의 ChatbotState 테이블 업데이트
+- Provider 추가 → `docs/provider-spec.md` + `docs/module-registry.md` 업데이트
+- API 변경 → `docs/api-spec.md` 업데이트
+- 데이터 스키마 변경 → `docs/data-dictionary.md` 업데이트
+- 기술 스택 변경 → `docs/PRD.md` + `README.md` + 해당 `.mdc` 업데이트
+- 문서 업데이트 없이 코드만 변경하는 것은 금지
+
+## 작업 유형별 규칙
+- 신규 기능 추가: `docs/prd/{번호}-{기능명}.md` PRD 먼저 작성
+- 패키지 업데이트/리팩토링/버그 수정: PRD 불필요, 바로 작업
+- 설정 체계 변경 (프레임워크 마이그레이션 등): PRD 불필요, 해당 `.mdc` 규칙 업데이트
