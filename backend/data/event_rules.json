@@ -1,0 +1,30 @@
+[
+  {
+    "event_id": "EVT_2025_SPRING",
+    "event_name": "봄맞이 할인전",
+    "start_at": "2025-03-01T00:00:00",
+    "end_at": "2025-03-31T23:59:59",
+    "coupon_type": "percent",
+    "discount_value": 10,
+    "min_purchase_amount": 30000,
+    "max_discount_amount": 5000,
+    "excluded_scope": ["식품", "주류"],
+    "stackable": false,
+    "customer_grade_condition": null,
+    "notice_template": "본 쿠폰은 식품/주류 카테고리에는 적용이 제외됩니다. 3만원 이상 구매 시 사용 가능합니다."
+  },
+  {
+    "event_id": "EVT_2025_WELCOME",
+    "event_name": "신규 가입 감사 쿠폰",
+    "start_at": "2025-01-01T00:00:00",
+    "end_at": "2025-12-31T23:59:59",
+    "coupon_type": "fixed",
+    "discount_value": 3000,
+    "min_purchase_amount": 15000,
+    "max_discount_amount": 3000,
+    "excluded_scope": [],
+    "stackable": true,
+    "customer_grade_condition": null,
+    "notice_template": "신규 가입 감사 쿠폰입니다. 1만5천원 이상 구매 시 사용 가능합니다."
+  }
+]

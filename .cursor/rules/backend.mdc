@@ -1,0 +1,52 @@
+---
+description: Python 백엔드 코딩 규칙. backend/ 폴더 내 모든 Python 파일에 적용.
+globs: backend/**/*.py
+---
+
+# Backend 코딩 규칙
+
+## 기술 스택
+- Python 3.12+
+- FastAPI (API 서버)
+- LangGraph (StateGraph 기반 파이프라인)
+- Pydantic v2 (데이터 모델)
+- OpenAI API (LLM 호출)
+
+## 폴더 구조
+- `main.py`: FastAPI 앱 생성 + uvicorn 실행
+- `api/`: FastAPI APIRouter 라우터들
+- `layers/`: 파이프라인 레이어 노드 (L1~L9 + L8.5)
+- `providers/`: DataBus Provider 구현체 (JSON/RDB/Vector/MCP/API)
+- `databus/`: Provider 라우팅 엔진 + 인터페이스
+- `memory/`: 기억 계층 (개인 기억 + 집단 지식)
+- `tone/`: 말투 엔진 (톤 결정 + 표현 검증)
+- `tools/`: 레거시 데이터 조회 서비스 (providers로 이관 중)
+- `data/`: 운영팀 관리 정적 데이터 (JSON)
+- `models/`: Pydantic 모델, ChatbotState
+
+## 레이어 규칙
+- 파일명: `l{N}_{name}.py` (예: l1_receive.py, l8_5_validate.py)
+- 함수 시그니처: `def l{N}_{name}(state: ChatbotState) -> dict`
+- 반환값은 ChatbotState의 일부 필드만 포함 (LangGraph가 merge)
+- 모든 레이어에서 audit_trail에 로그 추가 필수
+- 레이어 명세: @docs/layer-spec.md
+
+## Provider 규칙
+- BaseProvider 상속 필수 (databus/base.py)
+- query() → ProviderResult 반환
+- 새 Provider 추가 시 databus/registry.py에만 등록
+- 명세: @docs/provider-spec.md
+
+## 에러 처리
+- 외부 API/데이터 조회 실패 시 facts에 에러 기록
+- 예외를 던지지 않고 missing_fields에 기록
+- 파이프라인이 중단되지 않도록 방어적 코딩
+
+## 타입 힌트
+- 모든 함수에 타입 힌트 필수
+- Pydantic 모델 적극 사용
+
+## 데이터 조회
+- 조회 매핑: @docs/query-mapping.md
+- 데이터 스키마: @docs/data-dictionary.md
+- Provider 명세: @docs/provider-spec.md

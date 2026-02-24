@@ -1,0 +1,44 @@
+[
+  {
+    "coupon_id": "CPN_001",
+    "user_key": "test_user_001",
+    "coupon_name": "봄맞이 10% 할인 쿠폰",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "min_order_amount": 30000,
+    "max_discount_amount": 5000,
+    "valid_from": "2025-03-01T00:00:00",
+    "valid_to": "2025-03-31T23:59:59",
+    "applicable_scope": "전체",
+    "excluded_scope": "식품, 주류",
+    "user_coupon_status": "다운로드"
+  },
+  {
+    "coupon_id": "CPN_002",
+    "user_key": "test_user_001",
+    "coupon_name": "신규가입 3,000원 쿠폰",
+    "discount_type": "fixed",
+    "discount_value": 3000,
+    "min_order_amount": 15000,
+    "max_discount_amount": 3000,
+    "valid_from": "2025-01-01T00:00:00",
+    "valid_to": "2025-12-31T23:59:59",
+    "applicable_scope": "전체",
+    "excluded_scope": "",
+    "user_coupon_status": "다운로드"
+  },
+  {
+    "coupon_id": "CPN_003",
+    "user_key": "test_user_001",
+    "coupon_name": "VIP 전용 쿠폰",
+    "discount_type": "percent",
+    "discount_value": 15,
+    "min_order_amount": 50000,
+    "max_discount_amount": 10000,
+    "valid_from": "2025-02-01T00:00:00",
+    "valid_to": "2025-02-28T23:59:59",
+    "applicable_scope": "전체",
+    "excluded_scope": "",
+    "user_coupon_status": "만료"
+  }
+]

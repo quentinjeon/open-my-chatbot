@@ -1,0 +1,74 @@
+[
+  {
+    "template_id": "TMPL_SHIP_PREPARING",
+    "intent_type": "shipping",
+    "sub_intent": "preparing",
+    "tone": "polite",
+    "template_text": "주문이 확인되었으며, 상품 준비 중입니다. 발송 시 알림을 보내드리겠습니다.",
+    "required_fields": [],
+    "disclaimer": "상품 준비 상황에 따라 발송일이 변동될 수 있습니다."
+  },
+  {
+    "template_id": "TMPL_SHIP_TRANSIT",
+    "intent_type": "shipping",
+    "sub_intent": "in_transit",
+    "tone": "polite",
+    "template_text": "주문하신 상품은 {carrier_name}로 발송되었으며, {estimated_delivery_date} 도착 예정입니다.\n송장번호: {tracking_number}",
+    "required_fields": ["carrier_name", "tracking_number", "estimated_delivery_date"],
+    "disclaimer": "배송 상황에 따라 도착일이 변동될 수 있습니다."
+  },
+  {
+    "template_id": "TMPL_SHIP_DELIVERED",
+    "intent_type": "shipping",
+    "sub_intent": "delivered",
+    "tone": "polite",
+    "template_text": "주문하신 상품이 배송 완료되었습니다. 상품은 잘 받으셨나요?",
+    "required_fields": [],
+    "disclaimer": null
+  },
+  {
+    "template_id": "TMPL_SHIP_DELAYED",
+    "intent_type": "shipping",
+    "sub_intent": "delayed",
+    "tone": "apologetic",
+    "template_text": "배송이 지연되고 있어 죄송합니다. 사유: {delay_reason}\n빠른 시일 내 도착할 수 있도록 확인하겠습니다.",
+    "required_fields": ["delay_reason"],
+    "disclaimer": null
+  },
+  {
+    "template_id": "TMPL_COUPON_EVENTS",
+    "intent_type": "coupon",
+    "sub_intent": null,
+    "tone": "polite",
+    "template_text": "현재 진행 중인 이벤트를 안내해 드립니다.",
+    "required_fields": [],
+    "disclaimer": "이벤트 조건 및 기간은 변경될 수 있습니다."
+  },
+  {
+    "template_id": "TMPL_RETURN_POLICY",
+    "intent_type": "return",
+    "sub_intent": null,
+    "tone": "polite",
+    "template_text": "교환/반품 정책을 안내해 드립니다.",
+    "required_fields": [],
+    "disclaimer": null
+  },
+  {
+    "template_id": "TMPL_HANDOFF",
+    "intent_type": "handoff",
+    "sub_intent": null,
+    "tone": "apologetic",
+    "template_text": "더 정확한 안내를 위해 상담원을 연결해 드리겠습니다. 잠시만 기다려 주세요.",
+    "required_fields": [],
+    "disclaimer": null
+  },
+  {
+    "template_id": "TMPL_INCIDENT",
+    "intent_type": "incident",
+    "sub_intent": null,
+    "tone": "apologetic",
+    "template_text": "[긴급 안내] {customer_message}",
+    "required_fields": ["customer_message"],
+    "disclaimer": null
+  }
+]

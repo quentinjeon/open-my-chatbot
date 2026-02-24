@@ -1,0 +1,42 @@
+---
+description: 프로젝트 전체 규칙. 모든 파일 작업 시 자동 적용.
+globs: **/*
+---
+
+# 프로젝트 규칙
+
+## 프로젝트 개요
+네이버톡톡 기반 커머스 CS 상담 챗봇.
+데이터 출처(Sheet/Table) 기반 근거 응답 시스템.
+
+## 프로젝트 구조
+- Backend: `backend/` (Python 3.12, FastAPI, LangGraph)
+- Frontend: `frontend/` (Next.js 14, TypeScript, Tailwind CSS)
+- 설계 문서: `docs/` (PRD, 데이터사전, 레이어명세, API명세, 조회매핑, Provider명세, 모듈등록부)
+- 기능별 PRD: `docs/prd/` (기능 단위 개발 요청서)
+- AI 규칙: `.cursor/rules/`
+
+## 문서 참조 원칙 (중요)
+- 코드 작성/수정 전 반드시 관련 docs/ 문서를 먼저 읽을 것
+- 전체 요구사항: `docs/PRD.md` (최상위 기준틀)
+- 레이어 로직: `docs/layer-spec.md`
+- 데이터 구조: `docs/data-dictionary.md`
+- 조회 로직: `docs/query-mapping.md`
+- API 설계: `docs/api-spec.md`
+- 데이터 출처: `docs/provider-spec.md`
+- 모듈 등록부: `docs/module-registry.md`
+- 기능별 PRD: `docs/prd/` 해당 기능 문서
+- 각 폴더의 AGENTS.md가 있으면 반드시 먼저 읽을 것
+
+## 언어
+- 사용자 응답: 항상 한글
+- 코드 주석: 한글 (비개발자가 읽을 수 있도록)
+- 변수명/함수명: 영어
+- 커밋 메시지: 한글
+
+## 핵심 원칙
+- 근거 기반 응답: 조회 데이터 없이 답변 생성 금지
+- 감사 추적: 모든 응답에 데이터 출처 기록
+- 안전한 이관: 판단 불가 시 상담사에게 컨텍스트 포함 이관
+- 모듈화: Provider/Memory/Tone은 독립 교체 가능
+- 학습: 대화가 쌓일수록 응답 품질 향상

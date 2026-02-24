@@ -1,0 +1,35 @@
+[
+  {
+    "order_item_id": "OI_001",
+    "order_id": "ORD_001",
+    "product_id": "PROD_001",
+    "product_name": "봄 니트 가디건",
+    "option_name": "베이지/M",
+    "quantity": 1,
+    "unit_price": 45000,
+    "item_status": "정상",
+    "delivered_at": null
+  },
+  {
+    "order_item_id": "OI_002",
+    "order_id": "ORD_002",
+    "product_id": "PROD_002",
+    "product_name": "데일리 티셔츠",
+    "option_name": "화이트/L",
+    "quantity": 2,
+    "unit_price": 16000,
+    "item_status": "정상",
+    "delivered_at": "2025-02-22T16:00:00"
+  },
+  {
+    "order_item_id": "OI_003",
+    "order_id": "ORD_003",
+    "product_id": "PROD_003",
+    "product_name": "프리미엄 자켓",
+    "option_name": "네이비/L",
+    "quantity": 1,
+    "unit_price": 78000,
+    "item_status": "정상",
+    "delivered_at": null
+  }
+]

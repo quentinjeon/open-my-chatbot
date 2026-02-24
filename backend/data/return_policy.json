@@ -1,0 +1,41 @@
+[
+  {
+    "policy_id": "RET_SIMPLE_CHANGE",
+    "policy_type": "반품",
+    "reason_type": "단순변심",
+    "eligible_days": 7,
+    "return_fee_payer": "고객",
+    "return_fee_amount": 3000,
+    "evidence_required": false,
+    "refund_sla": "반품 확인 후 3영업일 이내",
+    "compensation_rule": null,
+    "escalation_required": false,
+    "template_message": "단순변심 반품은 수령 후 7일 이내에 신청 가능합니다. 반품 배송비 3,000원은 고객 부담이며, 반품 확인 후 3영업일 이내에 환불 처리됩니다."
+  },
+  {
+    "policy_id": "RET_DEFECT",
+    "policy_type": "반품",
+    "reason_type": "불량",
+    "eligible_days": 30,
+    "return_fee_payer": "판매자",
+    "return_fee_amount": 0,
+    "evidence_required": true,
+    "refund_sla": "반품 확인 후 1영업일 이내",
+    "compensation_rule": "불량 확인 시 교환 + 5,000원 쿠폰 지급",
+    "escalation_required": false,
+    "template_message": "불량 상품 반품은 수령 후 30일 이내 신청 가능합니다. 반품 배송비는 판매자 부담이며, 불량 확인 사진을 함께 보내주시면 빠르게 처리해 드리겠습니다."
+  },
+  {
+    "policy_id": "RET_WRONG_DELIVERY",
+    "policy_type": "교환",
+    "reason_type": "오배송",
+    "eligible_days": 14,
+    "return_fee_payer": "판매자",
+    "return_fee_amount": 0,
+    "evidence_required": true,
+    "refund_sla": "확인 후 즉시 재발송",
+    "compensation_rule": "오배송 확인 시 즉시 재발송 + 사과 쿠폰",
+    "escalation_required": false,
+    "template_message": "오배송이 확인되면 즉시 정상 상품을 재발송해 드리며, 반품 배송비는 저희가 부담합니다. 받으신 상품 사진을 보내주시면 빠르게 처리 가능합니다."
+  }
+]

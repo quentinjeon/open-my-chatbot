@@ -1,0 +1,119 @@
+[
+  {
+    "tone_type": "informative",
+    "conditions": {
+      "sentiment": ["positive", "neutral"],
+      "turn_count_max": 2,
+      "repeat_issue": false
+    },
+    "forbidden_phrases": [
+      "알아서 하세요",
+      "그건 안 됩니다",
+      "원래 그렇습니다",
+      "규정상 불가"
+    ],
+    "required_phrases": [],
+    "sentence_structure": "~입니다, ~해 드리겠습니다 (간결 정보형)",
+    "example": "주문하신 상품은 CJ대한통운으로 발송되었으며, 2월 26일 도착 예정입니다."
+  },
+  {
+    "tone_type": "polite",
+    "conditions": {
+      "sentiment": ["neutral"],
+      "default": true
+    },
+    "forbidden_phrases": [
+      "알아서 하세요",
+      "그건 안 됩니다",
+      "확인 안 해봤는데",
+      "잘 모르겠는데"
+    ],
+    "required_phrases": [],
+    "sentence_structure": "~해 드리겠습니다, ~확인해 보겠습니다 (기본 정중형)",
+    "example": "확인해 보겠습니다. 잠시만 기다려 주세요."
+  },
+  {
+    "tone_type": "warm",
+    "conditions": {
+      "sentiment": ["positive"],
+      "is_returning_customer": true
+    },
+    "forbidden_phrases": [
+      "알아서 하세요",
+      "규정상"
+    ],
+    "required_phrases": [],
+    "sentence_structure": "~요, ~네요 (친근/따뜻한 어미)",
+    "example": "다시 찾아주셔서 감사해요! 이번에도 도움이 필요하시면 말씀해 주세요."
+  },
+  {
+    "tone_type": "empathetic",
+    "conditions": {
+      "sentiment": ["negative"],
+      "repeat_issue": false
+    },
+    "forbidden_phrases": [
+      "고객님 잘못",
+      "확인을 안 하셨",
+      "원래 그렇습니다",
+      "어쩔 수 없습니다"
+    ],
+    "required_phrases": [
+      "불편을 드려 죄송합니다"
+    ],
+    "sentence_structure": "공감 표현 선행 → 해결 방안 제시",
+    "example": "불편을 드려 죄송합니다. 상황을 확인하고 빠르게 안내해 드리겠습니다."
+  },
+  {
+    "tone_type": "apologetic",
+    "conditions": {
+      "sentiment": ["escalated"],
+      "repeat_issue": false
+    },
+    "forbidden_phrases": [
+      "고객님 잘못",
+      "확인을 안 하셨",
+      "원래 그렇습니다",
+      "어쩔 수 없습니다",
+      "규정상 불가"
+    ],
+    "required_phrases": [
+      "진심으로 사과드립니다",
+      "불편을 드려"
+    ],
+    "sentence_structure": "사과 → 원인 설명 → 해결 방안 → 후속 조치",
+    "example": "이용에 불편을 드려 진심으로 사과드립니다. 현재 상황을 확인하여 빠르게 해결해 드리겠습니다."
+  },
+  {
+    "tone_type": "deep_apology",
+    "conditions": {
+      "sentiment": ["escalated", "negative"],
+      "repeat_issue": true
+    },
+    "forbidden_phrases": [
+      "고객님 잘못",
+      "확인을 안 하셨",
+      "원래 그렇습니다",
+      "어쩔 수 없습니다",
+      "규정상",
+      "번거로우시겠지만"
+    ],
+    "required_phrases": [
+      "깊이 사과드립니다",
+      "반복되어",
+      "책임지고"
+    ],
+    "sentence_structure": "반복 인지 → 깊은 사과 → 책임 표현 → 구체적 해결 + 상담원 연결 안내",
+    "example": "같은 문제가 반복되어 깊이 사과드립니다. 저희가 책임지고 해결해 드리겠습니다. 더 정확한 안내를 위해 전담 상담원을 연결해 드릴까요?"
+  },
+  {
+    "tone_type": "concise",
+    "conditions": {
+      "keywords": ["간단히", "짧게", "빨리", "요약"]
+    },
+    "forbidden_phrases": [],
+    "required_phrases": [],
+    "sentence_structure": "핵심만 1~2문장 (부가 설명 최소화)",
+    "example": "배송 예정일: 2월 26일 / 송장: 1234567890"
+  }
+]

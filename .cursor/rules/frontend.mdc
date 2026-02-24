@@ -1,0 +1,40 @@
+---
+description: Next.js 프론트엔드 코딩 규칙. frontend/ 폴더 내 모든 TS/TSX 파일에 적용.
+globs: frontend/**/*.{ts,tsx}
+---
+
+# Frontend 코딩 규칙
+
+## 기술 스택
+- Next.js 14 (App Router)
+- TypeScript (strict mode)
+- Tailwind CSS
+- shadcn/ui (컴포넌트 라이브러리)
+
+## 폴더 구조
+- `app/{기능}/page.tsx`: 화면 = 폴더 단위
+- `app/{기능}/components/`: 해당 화면 전용 컴포넌트
+- `app/{기능}/hooks/`: 해당 화면 전용 훅
+- `components/ui/`: 공통 UI 컴포넌트 (버튼, 인풋 등)
+- `components/layout/`: 레이아웃 컴포넌트 (헤더, 사이드바)
+- `lib/`: 유틸리티, API 클라이언트
+
+## 컴포넌트 규칙
+- 서버 컴포넌트 기본, 클라이언트 필요 시에만 "use client"
+- API 호출은 반드시 `lib/api-client.ts`를 통해서
+- Props 타입은 컴포넌트 파일 상단에 정의
+
+## 스타일 규칙
+- Tailwind 유틸리티 클래스 사용
+- 커스텀 CSS 파일 작성 금지
+- shadcn/ui 컴포넌트 우선 사용
+
+## 채팅 UI
+- 봇 메시지: 좌측 정렬, 회색 배경
+- 사용자 메시지: 우측 정렬, 파란 배경
+- 빠른선택 버튼: 말풍선 아래 가로 나열
+- 입력폼: 인라인 또는 모달
+
+## API 연동
+- Backend URL: 환경변수 NEXT_PUBLIC_API_URL
+- API 명세: @docs/api-spec.md

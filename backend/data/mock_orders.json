@@ -1,0 +1,38 @@
+[
+  {
+    "order_id": "ORD_001",
+    "user_id": "USR_001",
+    "order_number": "20250224-00123",
+    "order_status": "배송중",
+    "payment_status": "완료",
+    "order_amount": 45000,
+    "discount_amount": 5000,
+    "shipping_fee": 0,
+    "ordered_at": "2025-02-22T10:30:00",
+    "cancelable": false
+  },
+  {
+    "order_id": "ORD_002",
+    "user_id": "USR_001",
+    "order_number": "20250220-00456",
+    "order_status": "배송완료",
+    "payment_status": "완료",
+    "order_amount": 32000,
+    "discount_amount": 3000,
+    "shipping_fee": 3000,
+    "ordered_at": "2025-02-20T14:00:00",
+    "cancelable": false
+  },
+  {
+    "order_id": "ORD_003",
+    "user_id": "USR_002",
+    "order_number": "20250224-00789",
+    "order_status": "결제완료",
+    "payment_status": "완료",
+    "order_amount": 78000,
+    "discount_amount": 0,
+    "shipping_fee": 0,
+    "ordered_at": "2025-02-24T09:00:00",
+    "cancelable": true
+  }
+]

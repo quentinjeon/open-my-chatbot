@@ -1,0 +1,28 @@
+[
+  {
+    "shipment_id": "SHP_001",
+    "order_id": "ORD_001",
+    "carrier_code": "cj",
+    "carrier_name": "CJ대한통운",
+    "tracking_number": "1234567890123",
+    "shipment_status": "배송중",
+    "dispatched_at": "2025-02-23T08:00:00",
+    "estimated_delivery_date": "2025-02-25",
+    "delivered_at": null,
+    "delay_flag": false,
+    "delay_reason": null
+  },
+  {
+    "shipment_id": "SHP_002",
+    "order_id": "ORD_002",
+    "carrier_code": "hanjin",
+    "carrier_name": "한진택배",
+    "tracking_number": "9876543210987",
+    "shipment_status": "배송완료",
+    "dispatched_at": "2025-02-21T09:00:00",
+    "estimated_delivery_date": "2025-02-22",
+    "delivered_at": "2025-02-22T16:00:00",
+    "delay_flag": false,
+    "delay_reason": null
+  }
+]
