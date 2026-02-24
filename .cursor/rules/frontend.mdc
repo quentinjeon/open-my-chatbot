@@ -6,7 +6,7 @@ globs: frontend/**/*.{ts,tsx}
 # Frontend 코딩 규칙
 
 ## 기술 스택
-- Next.js 14 (App Router)
+- Next.js 15 (App Router)
 - TypeScript (strict mode)
 - Tailwind CSS
 - shadcn/ui (컴포넌트 라이브러리)

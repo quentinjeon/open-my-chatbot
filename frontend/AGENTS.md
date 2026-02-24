@@ -1,6 +1,6 @@
 # Frontend 구조 안내
 
-Next.js 14 (App Router) 기반 프론트엔드입니다.
+Next.js 15 (App Router) 기반 프론트엔드입니다.
 
 ## 폴더 구조
 

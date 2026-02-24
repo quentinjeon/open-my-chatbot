@@ -11,7 +11,7 @@ globs: **/*
 
 ## 프로젝트 구조
 - Backend: `backend/` (Python 3.12, FastAPI, LangGraph)
-- Frontend: `frontend/` (Next.js 14, TypeScript, Tailwind CSS)
+- Frontend: `frontend/` (Next.js 15, TypeScript, Tailwind CSS)
 - 설계 문서: `docs/` (PRD, 데이터사전, 레이어명세, API명세, 조회매핑, Provider명세, 모듈등록부)
 - 기능별 PRD: `docs/prd/` (기능 단위 개발 요청서)
 - AI 규칙: `.cursor/rules/`

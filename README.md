@@ -19,7 +19,7 @@
 |------|------|------|
 | Backend | Python 3.12, FastAPI | API 서버 |
 | Agent | LangGraph (StateGraph) | 레이어 상태 그래프 파이프라인 |
-| Frontend | Next.js 14 (App Router) | 채팅 UI + 관리자 화면 |
+| Frontend | Next.js 15 (App Router) | 채팅 UI + 관리자 화면 |
 | 스타일 | Tailwind CSS, shadcn/ui | 컴포넌트 라이브러리 |
 | LLM | OpenAI GPT-4o | 의도분류, 엔티티 추출, 응답 생성 |
 | RDB | JSON 파일 (MVP) → PostgreSQL (Phase 2) | 주문/배송/쿠폰 등 |
